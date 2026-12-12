@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ESCOPO</title>
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ESCOPO">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="description" content="51 ferramentas de gestão com guia, exemplo e formulário: entender, priorizar, planejar, executar, melhorar e medir. Funciona offline; os dados ficam no seu computador.">
+  <meta name="theme-color" content="#F1EFE9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161514" media="(prefers-color-scheme: dark)">
+  <meta name="view-transition" content="same-origin">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="side">
+      <a class="brand" href="#/inicio" aria-label="ESCOPO, ir para o início">
+        <img src="icon.svg" alt="" width="28" height="28">
+        <span>ESCOPO</span>
+      </a>
+      <nav class="nav" aria-label="Seções">
+        <a href="#/inicio" data-nav="inicio"><b><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg></b><span>Início</span></a>
+        <div class="nav-sep" role="presentation"></div>
+        <a href="#/g/1" data-nav="g1"><b>1</b><span>Entender o problema</span></a>
+        <a href="#/g/2" data-nav="g2"><b>2</b><span>Priorizar</span></a>
+        <a href="#/g/3" data-nav="g3"><b>3</b><span>Definir a estratégia</span></a>
+        <a href="#/g/4" data-nav="g4"><b>4</b><span>Colocar em prática</span></a>
+        <a href="#/g/5" data-nav="g5"><b>5</b><span>Melhorar o processo</span></a>
+        <a href="#/g/6" data-nav="g6"><b>6</b><span>Medir resultados</span></a>
+        <div class="nav-sep" role="presentation"></div>
+        <a href="#/casos" data-nav="casos" class="nav-foot"><b><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7a1.5 1.5 0 0 1 1.5-1.5h4l2 2.5h8a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5z"/></svg></b><span>Meus casos</span></a>
+        <a href="#/dados" data-nav="dados"><b><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></svg></b><span>Dados e backup</span></a>
+      </nav>
+      <a id="sync-badge" class="sync-badge" href="#/dados" hidden></a>
+      <p class="side-note">Os casos ficam só neste computador.</p>
+    </aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="escopo.bundle.js" defer></script>
+</body>
+</html>
